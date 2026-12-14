@@ -29,14 +29,14 @@ The primary objectives of this project are:
 
 For a spherically symmetric star in hydrostatic equilibrium, the Newtonian stellar structure equations are
 
-\[
+$$
 \frac{dM(r)}{dr}=4\pi r^2\rho(r),
-\]
+$$
 
-\[
+$$
 \frac{dP(r)}{dr}
 =-\frac{GM(r)\rho(r)}{r^2}.
-\]
+$$
 
 For a non-relativistic degenerate electron gas, the polytropic equation of state is
 
