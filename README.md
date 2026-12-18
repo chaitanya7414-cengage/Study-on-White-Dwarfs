@@ -291,13 +291,6 @@ To reproduce the calculations:
 4. Ensure that the observational datasets are available in the appropriate directory.
 5. Run the numerical calculations to reproduce the theoretical mass–radius relationships.
 
-Install the dependencies using:
-
-```bash
-pip install -r requirements.txt
-```
-
----
 
 ## 11. References
 
