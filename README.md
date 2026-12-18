@@ -40,15 +40,15 @@ $$
 
 For a non-relativistic degenerate electron gas, the polytropic equation of state is
 
-\[
+$$
 P=K\rho^{5/3}.
-\]
+$$
 
 This corresponds to a polytropic index
 
-\[
+$$
 n=\frac{3}{2}.
-\]
+$$
 
 The Lane–Emden equation is employed to obtain the corresponding stellar density profiles and mass–radius relationship.
 
@@ -58,32 +58,31 @@ In the relativistic regime, Newtonian hydrostatic equilibrium is replaced by the
 
 The TOV equations are
 
-\[
+$$
 \frac{dM(r)}{dr}
 =4\pi r^2\frac{\varepsilon(r)}{c^2},
-\]
+$$
 
 and
 
-\[
+$$
 \frac{dP(r)}{dr}
-=
--\frac{G}{c^2}
+=-\frac{G}{c^2}
 \frac{
 (\varepsilon+P)
 \left(M+\frac{4\pi r^3P}{c^2}\right)
 }{
 r^2\left(1-\frac{2GM}{rc^2}\right)
 }.
-\]
+$$
 
 Here,
 
-- \(M(r)\) is the enclosed gravitational mass.
-- \(P(r)\) is the pressure.
-- \(\varepsilon(r)\) is the total energy density.
-- \(G\) is the gravitational constant.
-- \(c\) is the speed of light.
+- $M(r)$ is the enclosed gravitational mass.
+- $P(r)$ is the pressure.
+- $\varepsilon(r)$ is the total energy density.
+- $G$ is the gravitational constant.
+- $c$ is the speed of light.
 
 The equations are numerically integrated with appropriate central conditions until the stellar surface is reached, where the pressure approaches zero.
 
@@ -91,15 +90,15 @@ The equations are numerically integrated with appropriate central conditions unt
 
 The relativistic polytropic model is investigated using
 
-\[
+$$
 P=K\rho^{1+1/n},
-\]
+$$
 
 with the relativistic polytropic index
 
-\[
+$$
 n=3.
-\]
+$$
 
 A dimensionless relativistic parameter is introduced to investigate the departure from Newtonian stellar structure.
 
@@ -111,32 +110,32 @@ The electron degeneracy pressure is also modelled using the exact zero-temperatu
 
 The dimensionless relativity parameter is
 
-\[
+$$
 x=\frac{p_F}{m_ec},
-\]
+$$
 
 where \(p_F\) is the electron Fermi momentum and \(m_e\) is the electron mass.
 
 The electron number density is
 
-\[
+$$
 n_e=
 \frac{(m_ec)^3}{3\pi^2\hbar^3}x^3.
-\]
+$$
 
 For a mean molecular weight per electron \(\mu_e\), the corresponding mass density is
 
-\[
+$$
 \rho=
 \frac{\mu_e m_u(m_ec)^3}
 {3\pi^2\hbar^3}x^3.
-\]
+$$
 
 The calculations adopt
 
-\[
+$$
 \mu_e=2.
-\]
+$$
 
 The exact Fermi equation of state is used with the TOV equations to investigate relativistic white dwarf configurations without relying on a single polytropic approximation.
 
@@ -187,9 +186,9 @@ The analysis considers different white dwarf samples, including:
 
 The observational measurements are represented in terms of
 
-\[
+$$
 (M_{\mathrm{obs}},R_{\mathrm{obs}}).
-\]
+$$
 
 The theoretical predictions are compared with these measurements through mass–radius diagrams.
 
@@ -214,25 +213,25 @@ The following comparisons are investigated:
 
 For the exact zero-temperature Fermi equation of state, a representative calculation at
 
-\[
+$$
 x_c=1
-\]
+$$
 
 gives approximately
 
-\[
+$$
 M=0.510021\,M_\odot,
-\]
+$$
 
-\[
+$$
 R=0.013948\,R_\odot.
-\]
+$$
 
 This corresponds to a radius of approximately
 
-\[
+$$
 R=9703.32\ \mathrm{km}.
-\]
+$$
 
 This is an illustrative numerical configuration, not a maximum-mass result.
 
