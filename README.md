@@ -251,45 +251,7 @@ The purpose is to assess the agreement between the theoretical models and the ob
 
 ---
 
-## 7. Repository Structure
-
-```text
-white-dwarf-structure/
-│
-├── README.md
-│
-├── theoretical_framework/
-│   ├── newtonian_polytrope.pdf
-│   ├── relativistic_polytrope.pdf
-│   └── tov_equations.pdf
-│
-├── data/
-│   ├── He_core_WDs_full.csv
-│   ├── CO_core_WDs_full.csv
-│   └── all_WDs_full.csv
-│
-├── codes/
-│   ├── lane_emden.py
-│   ├── tov_polytrope.py
-│   └── tov_fermi_eos.py
-│
-├── notebooks/
-│   └── analysis.ipynb
-│
-├── results/
-│   ├── newtonian_model.png
-│   ├── relativistic_polytrope.png
-│   ├── fermi_eos.png
-│   └── observational_comparison.png
-│
-└── requirements.txt
-```
-
-*The filenames above are a proposed organisation; adjust them to match your actual files.*
-
----
-
-## 8. Limitations and Scope
+## 7. Limitations and Scope
 
 The present investigation focuses on idealised, non-rotating, spherically symmetric white dwarf configurations.
 
@@ -305,7 +267,7 @@ These effects may become important when investigating more realistic white dwarf
 
 ---
 
-## 9. Future Directions
+## 8. Future Directions
 
 Possible extensions of this work include:
 
@@ -317,7 +279,7 @@ Possible extensions of this work include:
 
 ---
 
-## 10. Reproducibility
+## 9. Reproducibility
 
 The numerical calculations are implemented in Python.
 
